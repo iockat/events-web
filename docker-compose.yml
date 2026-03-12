@@ -1,0 +1,10 @@
+services:
+  events-web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      EVENTS_ENDPOINT: "https://events.rockat.net"
+      STREAM_ENDPOINT: "https://events.rockat.net/stream/"
+      PAGE_BRAND: "Rockat"
+      PAGE_TITLE: "Events"

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>__PAGE_TITLE__</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      window.__CONFIG__ = {
+        eventsEndpoint: "__EVENTS_ENDPOINT__",
+        streamEndpoint: "__STREAM_ENDPOINT__",
+        pageTitle: "__PAGE_TITLE__",
+      };
+    </script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">__PAGE_BRAND__</p>
+        <h1 id="page-title">__PAGE_TITLE__</h1>
+        <div class="status-row">
+          <span class="status-dot" id="status-dot" aria-hidden="true"></span>
+          <span class="status-text" id="status-text">Connecting…</span>
+          <span class="status-count" id="status-count">0 events</span>
+        </div>
+      </header>
+
+      <section class="panel" aria-live="polite">
+        <ul class="events" id="events-list"></ul>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
